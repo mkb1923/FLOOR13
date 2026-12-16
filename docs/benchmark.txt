@@ -1,0 +1,31 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+window (64, 64) on 
+LOW street | avg 1184.4 FPS | 1% low 215.9 | p50/p95/p99 0.76/1.28/2.17 ms | render CPU/GPU 0.00/0.00 ms | VRAM 0 MiB | CCTV 0
+LOW lobby | avg 1384.7 FPS | 1% low 179.5 | p50/p95/p99 0.65/0.97/2.47 ms | render CPU/GPU 0.00/0.00 ms | VRAM 0 MiB | CCTV 0
+LOW corridor | avg 1507.3 FPS | 1% low 227.8 | p50/p95/p99 0.62/0.83/1.24 ms | render CPU/GPU 0.00/0.00 ms | VRAM 0 MiB | CCTV 0
+LOW flat | avg 1511.5 FPS | 1% low 366.8 | p50/p95/p99 0.63/0.85/1.34 ms | render CPU/GPU 0.00/0.00 ms | VRAM 0 MiB | CCTV 0
+LOW security | avg 1481.0 FPS | 1% low 404.5 | p50/p95/p99 0.66/0.84/1.23 ms | render CPU/GPU 0.00/0.00 ms | VRAM 0 MiB | CCTV 420
+LOW stairs | avg 1433.6 FPS | 1% low 203.1 | p50/p95/p99 0.65/0.84/1.18 ms | render CPU/GPU 0.00/0.00 ms | VRAM 0 MiB | CCTV 0
+LOW passage | avg 1348.0 FPS | 1% low 228.7 | p50/p95/p99 0.70/0.89/1.22 ms | render CPU/GPU 0.00/0.00 ms | VRAM 0 MiB | CCTV 0
+MEDIUM street | avg 1368.7 FPS | 1% low 230.4 | p50/p95/p99 0.69/0.89/1.39 ms | render CPU/GPU 0.00/0.00 ms | VRAM 0 MiB | CCTV 0
+MEDIUM lobby | avg 1282.2 FPS | 1% low 305.2 | p50/p95/p99 0.74/1.04/1.45 ms | render CPU/GPU 0.00/0.00 ms | VRAM 0 MiB | CCTV 0
+MEDIUM corridor | avg 1315.2 FPS | 1% low 316.7 | p50/p95/p99 0.73/0.97/1.24 ms | render CPU/GPU 0.00/0.00 ms | VRAM 0 MiB | CCTV 0
+MEDIUM flat | avg 1415.8 FPS | 1% low 266.5 | p50/p95/p99 0.67/0.87/0.97 ms | render CPU/GPU 0.00/0.00 ms | VRAM 0 MiB | CCTV 0
+MEDIUM security | avg 1274.4 FPS | 1% low 177.7 | p50/p95/p99 0.71/1.05/1.72 ms | render CPU/GPU 0.00/0.00 ms | VRAM 0 MiB | CCTV 450
+MEDIUM stairs | avg 1396.1 FPS | 1% low 406.1 | p50/p95/p99 0.69/0.97/1.33 ms | render CPU/GPU 0.00/0.00 ms | VRAM 0 MiB | CCTV 0
+MEDIUM passage | avg 1481.1 FPS | 1% low 790.2 | p50/p95/p99 0.66/0.88/1.01 ms | render CPU/GPU 0.00/0.00 ms | VRAM 0 MiB | CCTV 0
+HIGH street | avg 1429.9 FPS | 1% low 273.7 | p50/p95/p99 0.65/0.89/2.25 ms | render CPU/GPU 0.00/0.00 ms | VRAM 0 MiB | CCTV 0
+HIGH lobby | avg 1407.1 FPS | 1% low 268.4 | p50/p95/p99 0.67/0.92/1.30 ms | render CPU/GPU 0.00/0.00 ms | VRAM 0 MiB | CCTV 0
+HIGH corridor | avg 1457.1 FPS | 1% low 296.4 | p50/p95/p99 0.65/0.92/1.39 ms | render CPU/GPU 0.00/0.00 ms | VRAM 0 MiB | CCTV 0
+HIGH flat | avg 1394.4 FPS | 1% low 404.2 | p50/p95/p99 0.69/0.91/1.04 ms | render CPU/GPU 0.00/0.00 ms | VRAM 0 MiB | CCTV 0
+HIGH security | avg 1358.0 FPS | 1% low 212.3 | p50/p95/p99 0.70/0.88/1.14 ms | render CPU/GPU 0.00/0.00 ms | VRAM 0 MiB | CCTV 481
+HIGH stairs | avg 1326.4 FPS | 1% low 419.0 | p50/p95/p99 0.73/0.98/1.22 ms | render CPU/GPU 0.00/0.00 ms | VRAM 0 MiB | CCTV 0
+HIGH passage | avg 1167.1 FPS | 1% low 189.5 | p50/p95/p99 0.81/1.04/2.74 ms | render CPU/GPU 0.00/0.00 ms | VRAM 0 MiB | CCTV 0
+ULTRA street | avg 1382.4 FPS | 1% low 254.4 | p50/p95/p99 0.68/0.95/1.70 ms | render CPU/GPU 0.00/0.00 ms | VRAM 0 MiB | CCTV 0
+ULTRA lobby | avg 1249.7 FPS | 1% low 230.1 | p50/p95/p99 0.76/1.02/1.74 ms | render CPU/GPU 0.00/0.00 ms | VRAM 0 MiB | CCTV 0
+ULTRA corridor | avg 1342.1 FPS | 1% low 353.5 | p50/p95/p99 0.71/0.95/1.51 ms | render CPU/GPU 0.00/0.00 ms | VRAM 0 MiB | CCTV 0
+ULTRA flat | avg 1489.1 FPS | 1% low 409.3 | p50/p95/p99 0.65/0.79/0.91 ms | render CPU/GPU 0.00/0.00 ms | VRAM 0 MiB | CCTV 0
+ULTRA security | avg 1491.9 FPS | 1% low 743.3 | p50/p95/p99 0.66/0.85/1.05 ms | render CPU/GPU 0.00/0.00 ms | VRAM 0 MiB | CCTV 540
+ULTRA stairs | avg 1485.9 FPS | 1% low 495.0 | p50/p95/p99 0.65/0.84/1.05 ms | render CPU/GPU 0.00/0.00 ms | VRAM 0 MiB | CCTV 0
+ULTRA passage | avg 1445.5 FPS | 1% low 367.4 | p50/p95/p99 0.66/0.86/0.97 ms | render CPU/GPU 0.00/0.00 ms | VRAM 0 MiB | CCTV 0

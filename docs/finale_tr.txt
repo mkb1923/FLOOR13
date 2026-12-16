@@ -1,0 +1,111 @@
+
+Normal
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[files]
+  ok    all scripts, scenes and resources load { "svg": 1, "tscn": 9, "wav": 304, "res": 7, "gd": 64, "gdshader": 17 } []
+  ok    title screen opens
+  ok    the code is saved to the notes
+  ok    reception returns
+  ok    reaches ch5_collapse  (waited 60 s)
+  ok    security has said it
+  ok    security contradiction precedes revelation
+  ok    optional tape matches route
+  ok    the side corridor loses its end
+  ok    the folding corridor opens
+  ok    new section 0
+  ok    escape section 0
+  ok    new section 1
+  ok    escape section 1
+  ok    new section 2
+  ok    escape section 2
+        fold 20.2 s
+  ok    the package wants to be opened
+  ok    monitors show earlier couriers
+  ok    reaches ch6  (waited 0 s)
+  ok    all three notes are still on the phone
+  ok    a wrong code keeps the exit shut
+  ok    reaches ch6_stairs  (waited 0 s)
+        staircase took 46 s
+  ok    outside, the building is gone
+  ok    it is 03:14 and the delivery history is erased
+  ok    ending 2/2 is shown
+  ok    ending statistics and award recorded
+  ok    true escape is unlocked
+  ok    no motorcycle attack in secret ending
+
+28 passed, 0 failed
+
+Zor
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[files]
+  ok    all scripts, scenes and resources load { "svg": 1, "tscn": 9, "wav": 304, "res": 7, "gd": 64, "gdshader": 17 } []
+  ok    title screen opens
+  ok    the code is saved to the notes
+  ok    reception returns
+  ok    reaches ch5_collapse  (waited 60 s)
+  ok    security has said it
+  ok    security contradiction precedes revelation
+  ok    optional tape matches route
+  ok    the side corridor loses its end
+  ok    the folding corridor opens
+  ok    new section 0
+  ok    escape section 0
+  ok    new section 1
+  ok    escape section 1
+  ok    new section 2
+  ok    escape section 2
+        fold 20.2 s
+  ok    the package wants to be opened
+  ok    monitors show earlier couriers
+  ok    reaches ch6  (waited 0 s)
+  ok    all three notes are still on the phone
+  ok    a wrong code keeps the exit shut
+  ok    reaches ch6_stairs  (waited 0 s)
+        staircase took 47 s
+  ok    outside, the building is gone
+  ok    it is 03:14 and the delivery history is erased
+  ok    ending 2/2 is shown
+  ok    ending statistics and award recorded
+  ok    true escape is unlocked
+  ok    no motorcycle attack in secret ending
+
+28 passed, 0 failed
+
+Kâbus
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[files]
+  ok    all scripts, scenes and resources load { "svg": 1, "tscn": 9, "wav": 304, "res": 7, "gd": 64, "gdshader": 17 } []
+  ok    title screen opens
+  ok    the code is saved to the notes
+  ok    reception returns
+  ok    reaches ch5_collapse  (waited 60 s)
+  ok    security has said it
+  ok    security contradiction precedes revelation
+  ok    optional tape matches route
+  ok    the side corridor loses its end
+  ok    the folding corridor opens
+  ok    new section 0
+  ok    escape section 0
+  ok    new section 1
+  ok    escape section 1
+  ok    new section 2
+  ok    escape section 2
+        fold 20.2 s
+  ok    the package wants to be opened
+  ok    monitors show earlier couriers
+  ok    reaches ch6  (waited 0 s)
+  ok    all three notes are still on the phone
+  ok    a wrong code keeps the exit shut
+  ok    reaches ch6_stairs  (waited 0 s)
+        staircase took 47 s
+  ok    outside, the building is gone
+  ok    it is 03:14 and the delivery history is erased
+  ok    ending 2/2 is shown
+  ok    ending statistics and award recorded
+  ok    true escape is unlocked
+  ok    no motorcycle attack in secret ending
+
+28 passed, 0 failed

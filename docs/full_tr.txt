@@ -1,0 +1,526 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[files]
+  ok    all scripts, scenes and resources load { "svg": 1, "tscn": 9, "wav": 304, "res": 7, "gd": 64, "gdshader": 17 } []
+  ok    title screen opens
+[data]
+  ok    six corridor states defined
+  ok    loop triggers and actions are valid []
+  ok    234 text keys exist in en and tr []
+  ok    central line is exact in Turkish
+  ok    nothing before the call gives the revelation away []
+  ok    46 referenced sounds exist []
+[settings]
+  ok    language switches at runtime
+  ok    quality presets change the environment
+  ok    master volume reaches the bus
+[player]
+  ok    player stands on the floor
+  ok    W moves forward
+  ok    walk 2.50 / sprint 4.60 m/s
+  ok    player comes to rest
+  ok    footsteps are emitted
+  ok    walls stop a sprinting player
+  ok    crouch shrinks the collider
+  ok    cannot stand up under the duct
+  ok    stands up once there is headroom
+  ok    duct blocks a standing player
+  ok    falling out of the map recovers
+  skip  mouse look (tests never capture the mouse)
+[elevator]
+  ok    motion is refused while the doors are open
+  ok    call button can be targeted
+  ok    call opens the doors
+  ok    state order closed > opening > open
+  ok    doors never close on the player
+  ok    empty lift closes by itself
+  ok    closed doors are solid
+  ok    dead panel does not start the lift
+[pause]
+  ok    ESC pauses
+  ok    nothing moves while paused
+  ok    ESC leaves settings, stays paused
+  ok    ESC resumes
+  ok    notice opens and holds the player
+  ok    notice closes with E
+[phone]
+  ok    Q raises the phone
+  ok    Q lowers it, F switches the flashlight
+  ok    messages and notes are stored once
+  ok    every phone page has content in both languages []
+  ok    phone contents survive save and restore
+  ok    display failure keeps the notes
+  ok    display recovers
+[keypad]
+  ok    digits, delete and clear work ["0714"]
+  ok    leaving returns no code
+[cctv]
+  ok    a screen wakes its camera
+  ok    entity visibility is set per camera
+  ok    the player's own eyes never see a camera-only entity
+  ok    static releases the camera
+  ok    screens switch off
+[doors]
+  ok    a closed door only delays the pursuit
+  ok    a barred door ends it
+  ok    a door opening onto the player does not trap them
+[checkpoints]
+  ok    arrival starts on solid ground in control
+  ok    dispatch starts on solid ground in control
+  ok    prologue starts on solid ground in control
+  ok    ch1 starts on solid ground in control
+  ok    ch2 starts on solid ground in control
+  ok    ch3 starts on solid ground in control
+  ok    ch3_security starts on solid ground in control
+  ok    rescue starts on solid ground in control
+  ok    archive starts on solid ground in control
+  ok    misdial starts on solid ground in control
+  ok    ch4 starts on solid ground in control
+  ok    ch4_room starts on solid ground in control
+  ok    ch4_chase starts on solid ground in control
+  ok    ch4_after starts on solid ground in control
+  ok    hunt starts on solid ground in control
+  ok    ch5 starts on solid ground in control
+  ok    ch5_collapse starts on solid ground in control
+  ok    ch6 starts on solid ground in control
+  ok    ch6_stairs starts on solid ground in control
+[full story, every clue, true escape]
+  ok    dispatch and order
+  ok    ignition
+  ok    curb contact
+  ok    drive train, throttle hand and instruments
+  ok    braking and recenter
+  ok    pause freezes ride
+Ride completed 23.3 s
+  ok    short ride 23.30 s
+  ok    continuous road reaches bike bay
+  ok    interaction park
+  ok    interaction off
+  ok    interaction parcel
+  ok    parcel and street checkpoint
+  ok    delivery history and courier comment
+  ok    a wrong apartment number does not open the entrance
+  ok    1301 opens the entrance
+  ok    lobby recording shows who followed
+  ok    nobody is there after turning round
+  ok    reaches ch1  (waited 14 s)
+  ok    it is 03:13 and the signal is gone
+  ok    the parcel is left at 1301
+  ok    photo is taken, the real door is closed
+  ok    1303 opens a little
+  ok    resident whisper at 1303
+  ok    reaches ch2  (waited 13 s)
+  ok    the parcel is back and it is still 03:13
+  ok    1301 has become 1305
+  ok    the other courier's messages are saved to the notes
+  ok    the power fails, emergency lights stay
+  ok    wrong order trips the switches
+  ok    power returns and the monitor wakes
+  ok    only the camera sees what stands behind the player
+  ok    the feed cuts
+  ok    CAM 06 preview completed before leaving
+  ok    a silhouette stands at the far end
+  ok    reaches ch3  (waited 15 s)
+  ok    looking back shows it in the lift
+  ok    the lift slams shut
+  ok    the television shows the corridor
+  ok    it knocks, speaks and tries the handle
+  ok    the corridor is empty at first
+  ok    then it comes out of a doorway
+  ok    reaches ch3_security  (waited 11 s)
+  ok    a photo of the player arrives
+  ok    reaches rescue  (waited 3 s)
+  ok    new interaction V6_ASK at (0.323541, 0.001, 20.60001)
+  ok    reaches archive  (waited 10 s)
+  ok    new interaction G_archive at (2.300447, 0.001, 5.000479)
+  ok    new interaction G_prints at (3.711264, 0.001, 4.64239)
+  ok    new interaction G_tape at (3.828753, 0.001, 4.953703)
+  ok    reaches misdial  (waited 22 s)
+  ok    new interaction V6_ANSWER at (3.82949, 0.001, 4.955654)
+  ok    false street loops back
+  ok    reaches ch4  (waited 0 s)
+  ok    reaches ch4_room  (waited 1 s)
+  ok    camera 4 shows it outside the door
+  ok    future scene repeated on entering security
+  ok    the staircase location is saved to the notes
+  ok    reaches ch4_chase  (waited 2 s)
+  ok    the pursuit begins
+  ok    door barred after 29 s, entity never closer than 3.0 m
+  ok    reaches ch4_after  (waited 0 s)
+  ok    the pursuit is over
+  ok    reaches hunt  (waited 14 s)
+  ok    pipe cover
+  ok    search ends fairly
+  ok    reaches ch5  (waited 5 s)
+  ok    the code is saved to the notes
+  ok    reception returns
+  ok    reaches ch5_collapse  (waited 62 s)
+  ok    security has said it
+  ok    security contradiction precedes revelation
+  ok    optional tape matches route
+  ok    the side corridor loses its end
+  ok    the folding corridor opens
+  ok    new section 0
+  ok    escape section 0
+  ok    new section 1
+  ok    escape section 1
+  ok    new section 2
+  ok    escape section 2
+        fold 20.2 s
+  ok    the package wants to be opened
+  ok    monitors show earlier couriers
+  ok    reaches ch6  (waited 0 s)
+  ok    all three notes are still on the phone
+  ok    a wrong code keeps the exit shut
+  ok    reaches ch6_stairs  (waited 0 s)
+        staircase took 47 s
+  ok    outside, the building is gone
+  ok    it is 03:14 and the delivery history is erased
+  ok    ending 2/2 is shown
+  ok    ending statistics and award recorded
+  ok    true escape is unlocked
+  ok    no motorcycle attack in secret ending
+        bot time 13.9 min
+[full story, no clues, false escape]
+  ok    dispatch and order
+  ok    ignition
+Ride completed 19.4 s
+  ok    short ride 19.43 s
+  ok    continuous road reaches bike bay
+  ok    interaction park
+  ok    interaction off
+  ok    interaction parcel
+  ok    parcel and street checkpoint
+  ok    delivery history and courier comment
+  ok    a wrong apartment number does not open the entrance
+  ok    1301 opens the entrance
+  ok    reaches ch1  (waited 14 s)
+  ok    it is 03:13 and the signal is gone
+  ok    the parcel is left at 1301
+  ok    photo is taken, the real door is closed
+  ok    1303 opens a little
+  ok    resident whisper at 1303
+  ok    reaches ch2  (waited 13 s)
+  ok    the parcel is back and it is still 03:13
+  ok    1301 has become 1305
+  ok    the power fails, emergency lights stay
+  ok    wrong order trips the switches
+  ok    power returns and the monitor wakes
+  ok    only the camera sees what stands behind the player
+  ok    the feed cuts
+  ok    CAM 06 preview completed before leaving
+  ok    a silhouette stands at the far end
+  ok    reaches ch3  (waited 15 s)
+  ok    the lift slams shut
+  ok    the television shows the corridor
+  ok    it knocks, speaks and tries the handle
+  ok    the corridor is empty at first
+  ok    then it comes out of a doorway
+  ok    reaches ch3_security  (waited 11 s)
+  ok    a photo of the player arrives
+  ok    reaches rescue  (waited 3 s)
+  ok    new interaction V6_ASK at (0.321223, 0.001, 20.60001)
+  ok    reaches archive  (waited 10 s)
+  ok    new interaction G_archive at (2.300447, 0.001, 5.000481)
+  ok    new interaction G_prints at (3.711263, 0.001, 4.642391)
+  ok    new interaction G_tape at (3.828753, 0.001, 4.953704)
+  ok    reaches misdial  (waited 22 s)
+  ok    new interaction V6_ANSWER at (3.829489, 0.001, 4.955655)
+  ok    false street loops back
+  ok    reaches ch4  (waited 0 s)
+  ok    reaches ch4_room  (waited 1 s)
+  ok    camera 4 shows it outside the door
+  ok    future scene repeated on entering security
+  ok    reaches ch4_chase  (waited 21 s)
+  ok    the pursuit begins
+  ok    door barred after 29 s, entity never closer than 2.8 m
+  ok    reaches ch4_after  (waited 0 s)
+  ok    the pursuit is over
+  ok    reaches hunt  (waited 14 s)
+  ok    pipe cover
+  ok    search ends fairly
+  ok    reaches ch5  (waited 5 s)
+  ok    reception returns
+  ok    reaches ch5_collapse  (waited 62 s)
+  ok    security has said it
+  ok    security contradiction precedes revelation
+  ok    optional tape matches route
+  ok    the side corridor loses its end
+  ok    the folding corridor opens
+  ok    new section 0
+  ok    escape section 0
+  ok    new section 1
+  ok    escape section 1
+  ok    new section 2
+  ok    escape section 2
+        fold 20.2 s
+  ok    the package wants to be opened
+  ok    monitors show earlier couriers
+  ok    reaches ch6  (waited 0 s)
+  ok    no clue is forced on the player
+  ok    the doors close in time
+  ok    03:14, delivery completed
+  ok    a new order for the courier's own home
+  ok    ending 1/2 is shown
+  ok    false escape is unlocked
+  ok    only one impact, exactly on seat contact
+        bot time 12.8 min
+[caught]
+  ok    ch4_chase: standing still is fatal
+  ok    fatal jaw strike ch4_chase
+  ok    capture count restored ch4_chase
+  ok    objective after death ch4_chase
+  ok    ch4_chase: restarts at the checkpoint with notes kept
+  ok    ch5_collapse: standing still is fatal
+  ok    fatal jaw strike ch5_collapse
+  ok    capture count restored ch5_collapse
+  ok    objective after death ch5_collapse
+  ok    ch5_collapse: restarts at the checkpoint with notes kept
+  ok    ch6: standing still is fatal
+  ok    fatal jaw strike ch6
+  ok    capture count restored ch6
+  ok    objective after death ch6
+  ok    ch6: restarts at the checkpoint with notes kept
+  ok    ch6_stairs: standing still is fatal
+  ok    fatal jaw strike ch6_stairs
+  ok    capture count restored ch6_stairs
+  ok    objective after death ch6_stairs
+  ok    ch6_stairs: restarts at the checkpoint with notes kept
+[progress]
+  ok    endings and checkpoint survive a restart
+  ok    menu offers Continue and Endings
+  ok    undiscovered endings stay hidden
+  ok    Continue restores the checkpoint
+  ok    a damaged file is ignored
+  ok    a new player sees neither
+[phase4]
+  ok    fourteen second normal sprint
+  ok    six second recovery
+  ok    exhaustion builds stress without locking controls
+  ok    sprint reserve in mandatory pursuit
+  ok    phone camera and phone light draw power
+  ok    power bank consumed exactly once
+  ok    independent portable light
+  ok    spare batteries spent once
+  ok    emergency light and notes at zero
+  ok    call at zero charge
+  ok    corruption restores the app
+  ok    save compatibility and validation
+  ok    checkpoint restores empty batteries and pickup flags
+  ok    first inspection
+  ok    second inspection has a camera-only visitor
+  ok    lens releases camera
+  ok    overdue encounter in visible corridor
+  ok    cooldown avoids immediate repeat
+  ok    event history excludes repeats
+  ok    dialogue blocks dynamic encounters
+  ok    quiet footsteps stay below distant hearing threshold
+  ok    sprint heard using last noise position
+  ok    maintenance cover reachable
+  ok    cover blocks sight
+  ok    hiding investigation sends a message
+  ok    visitor waits outside cover
+  ok    visitor retreats safely
+  ok    exit cover immediately
+  ok    fast crossing ends and counts
+  ok    investigation retreats safely
+  ok    ceiling rig restored
+  ok    separate Air channel
+  ok    separate Pulse channel
+  ok    separate Scare channel
+  ok    new foley resources
+  ok    controller move_left
+  ok    controller look_r
+  ok    controller interact
+  ok    controller sprint
+  ok    controller crouch
+  ok    controller phone
+  ok    controller flashlight
+  ok    controller pause
+  ok    controller gear
+  ok    new translations en
+  ok    new translations tr
+  ok    idempotent achievements
+  ok    badge menu populated
+[phase5]
+  ok    arrival checkpoint recovers before dismount
+  ok    get off before collecting
+  ok    street transition restores boundaries
+  ok    Turkish HUD with English voice path
+  ok    hint level 2 and separate TR voice
+  ok    last hint without keypad solution
+  ok    difficulty updates hint delay
+  ok    transition resets hint timer
+  ok    objective visibility
+  ok    phase5 bus Monster
+  ok    phase5 bus Rider
+  ok    phase5 bus Interface
+  ok    phase5 bus RoomVoice
+  ok    phase5 bus Handset
+  ok    phase5 bus Tape
+  ok    phase5 bus Mimic
+  ok    monster slider reaches bus
+  ok    positional test signal and pitch timing phone
+  ok    positional test signal and pitch timing radio
+  ok    positional test signal and pitch timing entity
+  ok    positional test signal and pitch timing room
+  ok    missing take preserves timing
+[phase6]
+  ok    creature skin and 18 joint rig
+  ok    baked topology and skin influences
+  ok    transition stalk
+  ok    transition search
+  ok    transition withdraw
+  ok    transition crawl
+  ok    transition sprint
+  ok    transition lurch
+  ok    transition stare
+  ok    monster stalk
+  ok    monster growl
+  ok    monster wail
+  ok    monster pursuit
+  ok    monster left
+  ok    monster right
+  ok    monster crawl
+  ok    monster ceiling
+  ok    monster scratch
+  ok    monster door
+  ok    monster near
+  ok    monster attack
+  ok    monster far
+  ok    monster retreat
+  ok    foley p4_joint
+  ok    foley p4_rasp
+  ok    foley p4_crawl
+  ok    foley p4_step0
+  ok    foley p4_step1
+  ok    foley p4_step2
+  ok    foley step_bare_0
+  ok    foley step_bare_1
+  ok    foley step_bare_2
+  ok    foley step_bare_3
+  ok    archive hint in tr
+  ok    missing take uses subtitle clock tr
+  selected recordings present tr 3/3
+  ok    archive hint in en
+  ok    missing take uses subtitle clock en
+  selected recordings present en 3/3
+  ok    checkpoint reload rescue
+  ok    checkpoint reload archive
+  ok    checkpoint reload misdial
+  ok    checkpoint reload hunt
+[phase7]
+  ok    title uses portrait artwork
+  ok    settings return to poster
+  ok    tr installed recordings 92
+  ok    recording length clock tr
+  ok    localized incident and hiding strings tr
+  ok    en installed recordings 92
+  ok    recording length clock en
+  ok    localized incident and hiding strings en
+  ok    external override attack
+  ok    external override growl
+  ok    external override near
+  ok    external override pursuit
+  ok    external override stalk
+  ok    external override wail
+  ok    objective on upper left
+  ok    route memory props
+  ok    unseen parcel shifts once
+  ok    occluded sounds lose range
+  ok    old sounds expire
+  ok    wardrobe action
+  ok    cover hides the player
+  ok    clear cue releases cover
+  ok    monitor preset 0
+  ok    monitor preset 1
+  ok    monitor preset 2
+  ok    monitor preset 3
+[phase8]
+  ok    menu loads under a veil
+  ok    loading releases control
+  ok    future courier in CAM 06
+  ok    chair moved after flicker
+  ok    feed releases courier and resets chair
+  ok    preview survives checkpoint
+  ok    physical replay
+  ok    skinned coat
+  ok    hand security
+  ok    hand fusebox
+  ok    hand hide
+  ok    hand tap
+  ok    hand sleeps
+  ok    no Steam requirement
+  ok    startup art and message
+  ok    outside preserves active rain
+  ok    interior disables rain
+  ok    spatial source tracking bounded
+  ok    stopped source removed from queue
+[phase9]
+  ok    shared sculpt on rig and attack
+  ok    nonfatal enforces spacing
+  ok    rapid open jaw
+  ok    nonfatal releases without death
+  ok    G drops owned order
+  ok    parcel impact
+  ok    restored parcel position and ownership
+  ok    mute restored and pickup distance checked
+  ok    near pickup exactly once
+  ok    silent incoming event
+  ok    one call at a time
+  ok    call cleanup
+  ok    hold breath spends finite reserve
+  ok    close an open door
+  ok    partial opening
+  ok    peek stops short
+  ok    target sprint ratio 1.100
+  ok    target sprint ratio 1.145
+  ok    target sprint ratio 1.200
+  ok    mapped drop9
+  ok    mapped pickup9
+  ok    mapped breath9
+  ok    mapped mute9
+  ok    mapped peek9
+  ok    audio bite
+  ok    audio mount
+  ok    audio split
+  ok    audio receiver
+  ok    audio pulse
+  ok    audio laugh
+  ok    script lock supersedes manual peek
+  ok    mirror when facing glass
+  ok    glance vanishes on turn
+  ok    mirror does not loop
+[phase3]
+  ok    bilingual escape hint
+  ok    gamma LUT and field of view
+  ok    night compressor and output limiter
+  ok    audio bus Voice
+  ok    audio bus Horror
+  ok    audio bus Music
+  ok    audio bus Ambience
+  ok    audio bus Effects
+  ok    no generated murmur
+  ok    reject malformed nested saves
+  ok    brief interaction buffer
+  ok    expired press is discarded
+  ok    lowering phone releases its feed
+  ok    window preferences retained in headless mode
+  ok    stopping in corridor triggers delayed footsteps
+  ok    increasing difficulty 0
+  ok    increasing difficulty 1
+  ok    increasing difficulty 2
+  ok    forced input lock protects player
+  ok    one CCTV render request per frame, active bank
+  ok    each camera scheduled without shadows
+  ok    each camera scheduled without shadows
+  ok    each camera scheduled without shadows
+  ok    each camera scheduled without shadows
+  ok    each camera scheduled without shadows
+  ok    each camera scheduled without shadows
+  ok    turned-away monitor stays idle
+  ok    security pursuit starts
+  ok    illuminated reaction window and spawn separation
+  ok    no live feed in chase
+
+490 passed, 0 failed

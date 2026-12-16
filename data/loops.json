@@ -1,0 +1,41 @@
+{
+	"responses": {"a1": "LINE_LOCKED", "a2": "LINE_LOCKED", "a3": "LINE_LOCKED", "a4": "LINE_LOCKED", "service": "LINE_SERVICE"},
+	"loops": [
+		{
+			"id": "the_customer",
+			"setup": {"lamp_mode": "steady", "lamp_color": "ffe3b3", "lamp_energy": 1.6, "ambient": 0.3, "fog": 0.022, "decay": 0.12, "notice_title": "NOTICE_1_TITLE", "shoes": "normal", "lit_doors": ["a2", "a3", "a4"], "auto_close": 9.0, "ambience": {"loop_drone": -27, "loop_vent": -30}},
+			"responses": {"notice": "NOTICE_1", "a2": "LINE_TV_INSIDE", "a4": "LINE_DINNER"},
+			"events": []
+		},
+		{
+			"id": "the_missing_courier",
+			"setup": {"lamp_mode": "flicker", "lamps": {"0": "steady", "5": "unstable"}, "lamp_color": "f1dfa6", "lamp_energy": 1.3, "ambient": 0.22, "fog": 0.034, "decay": 0.48, "reflections": 0.9, "notice_title": "NOTICE_2_TITLE", "shoes": "turned", "auto_close": 7.0, "ambience": {"loop_drone": -22, "loop_drone_dark": -30}},
+			"responses": {"a1": "LINE_NOBODY", "a2": "LINE_NOBODY", "a3": "LINE_NOBODY", "a4": "LINE_NOBODY", "notice": "NOTICE_2"},
+			"events": []
+		},
+		{
+			"id": "dont_look_back",
+			"setup": {"lamp_mode": "unstable", "lamps": {"0": "flicker", "2": "flicker", "4": "off", "5": "flicker"}, "lamp_color": "d9c98f", "lamp_energy": 1.15, "ambient": 0.17, "fog": 0.045, "decay": 0.74, "reflections": 0.7, "notice_title": "NOTICE_3_TITLE", "shoes": "procession", "ambience": {"loop_drone_dark": -21}},
+			"responses": {"a1": "LINE_NOBODY", "a2": "LINE_NOBODY", "a3": "LINE_NOBODY", "a4": "LINE_NOBODY", "notice": "NOTICE_3"},
+			"events": []
+		},
+		{
+			"id": "the_pursuit",
+			"setup": {"lamp_mode": "unstable", "lamps": {"0": "off", "1": "flicker", "4": "steady", "5": "flicker", "6": "flicker"}, "lamp_color": "d0c795", "lamp_energy": 1.15, "ambient": 0.16, "fog": 0.045, "decay": 0.8, "reflections": 0.6, "notice_title": "NOTICE_3_TITLE", "shoes": "procession", "ambience": {"loop_drone_dark": -21}},
+			"responses": {"a1": "LINE_NOBODY", "a2": "LINE_NOBODY", "a3": "LINE_NOBODY", "a4": "LINE_NOBODY", "notice": "NOTICE_3"},
+			"events": []
+		},
+		{
+			"id": "never_existed",
+			"setup": {"lamp_mode": "flicker", "lamps": {"0": "unstable", "4": "steady"}, "lamp_color": "c9cfa0", "lamp_energy": 1.2, "ambient": 0.17, "fog": 0.045, "decay": 0.86, "reflections": 0.6, "notice_title": "NOTICE_3_TITLE", "shoes": "procession", "ambience": {"loop_drone_dark": -22}},
+			"responses": {"a1": "LINE_NOBODY", "a2": "LINE_NOBODY", "a3": "LINE_NOBODY", "a4": "LINE_NOBODY", "notice": "NOTICE_3"},
+			"events": []
+		},
+		{
+			"id": "collapse",
+			"setup": {"lamp_mode": "unstable", "lamps": {"1": "flicker", "3": "flicker"}, "lamp_color": "c08a6a", "lamp_energy": 1.25, "ambient": 0.15, "fog": 0.06, "decay": 1.0, "reflections": 0.5, "notice_title": "NOTICE_3_TITLE", "shoes": "procession", "ambience": {"loop_drone_dark": -15}},
+			"responses": {"a1": "LINE_NOBODY", "a2": "LINE_NOBODY", "a3": "LINE_NOBODY", "a4": "LINE_NOBODY", "notice": "NOTICE_3"},
+			"events": []
+		}
+	]
+}

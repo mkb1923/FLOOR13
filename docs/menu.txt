@@ -1,0 +1,10 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+tr screen 2 layout (0.0, 0.0)
+tr screen 4 layout (1688.0, 866.0)
+tr screen 8 layout (894.0, 548.0)
+tr screen 10 layout (894.0, 527.0)
+en screen 2 layout (0.0, 0.0)
+en screen 4 layout (1688.0, 866.0)
+en screen 8 layout (894.0, 548.0)
+en screen 10 layout (894.0, 527.0)

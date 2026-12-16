@@ -1,0 +1,668 @@
+keys,en,tr
+UI_START,Start Game,Oyuna Başla
+UI_SETTINGS,Settings,Ayarlar
+UI_EXIT,Exit,Çıkış
+UI_RESUME,Resume,Devam Et
+UI_TITLE,Main Menu,Ana Menü
+UI_BACK,Back,Geri
+UI_PAUSED,PAUSED,DURAKLATILDI
+UI_QUALITY,Graphics quality,Grafik kalitesi
+UI_QUALITY_0,Low,Düşük
+UI_QUALITY_1,Medium,Orta
+UI_QUALITY_2,High,Yüksek
+UI_QUALITY_3,Ultra,Ultra
+UI_BRIGHTNESS,Brightness,Parlaklık
+UI_FULLSCREEN,Fullscreen,Tam ekran
+UI_VSYNC,V-Sync,Dikey eşitleme
+UI_MASTER,Master volume,Ana ses
+UI_AMBIENCE,Ambience,Ortam sesi
+UI_EFFECTS,Effects,Efektler
+UI_SENSITIVITY,Mouse sensitivity,Fare hassasiyeti
+UI_HEAD_BOB,Camera motion,Kamera hareketi
+UI_LANGUAGE,Language,Dil
+UI_HEADPHONES,Headphones recommended,Kulaklık önerilir
+UI_CLOSE,[E] Close,[E] Kapat
+PROMPT_USE,Use,Kullan
+PROMPT_DOOR,Try the door,Kapıyı dene
+PROMPT_CALL,Call the elevator,Asansörü çağır
+PROMPT_GROUND,Ground floor,Zemin kat
+PROMPT_READ,Read,Oku
+PROMPT_LOOK,Look,Bak
+LINE_OBSTRUCTED,I have to step away from the doors.,Kapıdan çekilmem lazım.
+LINE_LOCKED,Locked.,Kilitli.
+NOTICE_1_TITLE,NOTICE,DUYURU
+NOTICE_2_TITLE,NOTICE,DUYURU
+NOTICE_3_TITLE,13,13
+NOTICE_1,"To all residents,
+
+The elevator is inspected every year on the 13th of March. Please do not use it between 03:00 and 04:00.
+
+If it stops at a floor you did not choose, stay inside and wait.
+
+Building management","Sayın sakinlerimiz,
+
+Asansörün bakımı her yıl 13 Mart'ta yapılır. Lütfen 03:00 ile 04:00 arasında kullanmayınız.
+
+Asansör seçmediğiniz bir katta durursa içeride kalın ve bekleyin.
+
+Bina yönetimi"
+NOTICE_3,"To the resident,
+
+You were told to stay inside.
+
+When it knocks, it is only polite to answer.","Sayın sakinimiz,
+
+Size içeride kalın denmişti.
+
+Kapı çalınırsa, karşılık vermek nezakettendir."
+UI_CONTINUE,Continue,Devam Et
+UI_RESTART,Restart from the Beginning,Baştan Başla
+UI_CHECKPOINT,Last Checkpoint,Son Kayıt Noktası
+UI_ENDINGS,Endings,Sonlar
+UI_REPLAY,Play Again,Yeniden Oyna
+UI_UNDISCOVERED,Not discovered yet.,Henüz keşfedilmedi.
+UI_UNDERSTOOD,I Understand,Anladım
+UI_REDUCE_FLASHING,Reduce flashing lights,Yanıp sönen ışıkları azalt
+WARN_TITLE,BEFORE YOU PLAY,OYUNA BAŞLAMADAN ÖNCE
+WARN_TEXT,"This game contains psychological horror, pursuit by a disturbing figure, sudden appearances and sounds, darkness and confined spaces. It also contains flickering lights that may affect people with photosensitive epilepsy. You can soften the flickering below or later in the settings. Please stop playing if you feel unwell.","Bu oyun psikolojik korku, rahatsız edici bir varlık tarafından kovalanma, ani görüntüler ve sesler, karanlık ve kapalı alanlar içerir. Ayrıca fotosensitif epilepsisi olan kişileri etkileyebilecek yanıp sönen ışıklar vardır. Titreşimi aşağıdan ya da daha sonra ayarlardan azaltabilirsiniz. Kendinizi kötü hissederseniz lütfen oynamayı bırakın."
+END_LABEL,ENDING %d/2,SON %d/2
+END_1_NAME,FALSE ESCAPE,SAHTE KAÇIŞ
+END_1_TEXT,It followed you home.,Seni evine kadar takip etti.
+END_2_NAME,TRUE ESCAPE,GERÇEK KAÇIŞ
+END_2_TEXT,The nightmare is over.,Kâbus sona erdi.
+END_TAGLINE,You can't escape a place that doesn't exist.,Var olmayan bir yerden kaçamazsın.
+SPK_ME,COURIER,KURYE
+SPK_CUSTOMER,CUSTOMER,MÜŞTERİ
+SPK_SECURITY,SECURITY,GÜVENLİK
+SPK_UNKNOWN,UNKNOWN,BİLİNMEYEN
+SPK_ENTITY,???,???
+PROMPT_PLACE,Leave the package,Paketi bırak
+PROMPT_PHOTO,Take the delivery photo,Teslimat fotoğrafını çek
+PROMPT_CALL_SECURITY,Call building security,Bina güvenliğini ara
+PROMPT_OPEN,Open,Aç
+PROMPT_OPEN_DOOR,Open the door,Kapıyı aç
+PROMPT_OPEN_PACKAGE,Open the package,Paketi aç
+PROMPT_PICK_PHONE,Pick up the phone,Telefonu al
+PROMPT_ANSWER,Answer,Cevapla
+PROMPT_RADIO,Use the radio,Telsizi kullan
+PROMPT_LISTEN,Listen,Dinle
+PROMPT_TAKE_FUSE,Take the fuse,Sigortayı al
+PROMPT_FUSEBOX,Fuse box,Sigorta kutusu
+PROMPT_LEVER,Pull the lever,Kolu çek
+PROMPT_SWITCH,Flip the switch,Şalteri kaldır
+PROMPT_KEYPAD,Enter a code,Kod gir
+PROMPT_INTERCOM,Intercom,Diafon
+PROMPT_CCTV,Look at the monitors,Monitörlere bak
+PROMPT_BIKE,Look,Bak
+PROMPT_BAR,Close the door!,Kapıyı kapat!
+PROMPT_EXIT,Get out!,Çık!
+SIGN_SERVICE,SERVICE EXIT,SERVİS ÇIKIŞI
+SIGN_SECURITY,SECURITY,GÜVENLİK
+SIGN_SECURITY_LEFT,◄ SECURITY,◄ GÜVENLİK
+SIGN_ARROW_R,►►►,►►►
+SIGN_LOBBY_SECURITY,"BUILDING SECURITY
+TEL  555 0113","BİNA GÜVENLİĞİ
+TEL  555 0113"
+SIGN_PANEL,"AFTER A POWER FAILURE
+
+1.  MAIN
+2.  LIGHTS
+3.  LIFT
+
+In this order only.","ELEKTRİK KESİLİRSE
+
+1.  ANA
+2.  IŞIK
+3.  ASANSÖR
+
+Yalnızca bu sırayla."
+SWITCH_MAIN,MAIN,ANA
+SWITCH_LIGHTING,LIGHTS,IŞIK
+SWITCH_ELEVATOR,LIFT,ASANSÖR
+HINT_MOVE,[WASD] Move    [SHIFT] Run    [CTRL] Crouch    [E] Interact,[WASD] Hareket    [SHIFT] Koş    [CTRL] Eğil    [E] Etkileşim
+HINT_PHONE,[Q] Phone    [1-3] or mouse wheel: pages    [F] Flashlight,[Q] Telefon    [1-3] veya fare tekerleği: sayfalar    [F] Fener
+HINT_PHOTO,Point the phone at the package. [Q] Phone    [E] Photo,Telefonu pakete doğrult. [Q] Telefon    [E] Fotoğraf
+HINT_FLASHLIGHT,[F] Flashlight,[F] Fener
+HINT_RUN,[SHIFT] RUN,[SHIFT] KOŞ
+HINT_KEYPAD,Digits: type or click    [Q] Phone    [ESC] Back,Rakamlar: yaz ya da tıkla    [Q] Telefon    [ESC] Geri
+KEYPAD_INTERCOM,APARTMENT,DAİRE
+KEYPAD_EXIT,SERVICE EXIT,SERVİS ÇIKIŞI
+PHONE_TAB_1,Delivery,Teslimat
+PHONE_TAB_2,Messages,Mesajlar
+PHONE_TAB_3,Notes,Notlar
+PHONE_APP,DELIVERY APP,TESLİMAT UYGULAMASI
+PHONE_REMINDER,"Last delivery of the night. Floor 13, Apartment 1301.","Gecenin son teslimatı. Kat 13, Daire 1301."
+PHONE_CUSTOMER,Customer,Müşteri
+PHONE_ANONYMOUS,Anonymous,Anonim
+PHONE_ADDRESS,Address,Adres
+PHONE_ADDRESS_1301,"Floor 13, Apartment 1301","Kat 13, Daire 1301"
+PHONE_ADDRESS_HOME,Your home address,Kendi ev adresin
+PHONE_REWARD_LABEL,Reward,Ücret
+PHONE_REWARD,Five times the normal amount,Normal ücretin beş katı
+PHONE_NOTE_LABEL,Note,Not
+PHONE_NOTE,"""Leave the package at the door. Do not ring the bell.""","""Paketi kapıya bırakın. Zili çalmayın."""
+PHONE_NOTE_HOME,"""Finally, you're here.""","""Sonunda geldin."""
+PHONE_STATUS_ACTIVE,Delivery in progress,Teslimat sürüyor
+PHONE_STATUS_UNVERIFIED,Delivery could not be verified. Awaiting customer confirmation.,Teslimat doğrulanamadı. Müşteri onayı bekleniyor.
+PHONE_STATUS_DONE,Delivery completed successfully.,Teslimat başarıyla tamamlandı.
+PHONE_STATUS_NEW,New order,Yeni sipariş
+PHONE_NEW_ORDER,New order. Customer: Anonymous,Yeni sipariş. Müşteri: Anonim
+PHONE_EMPTY,No delivery history.,Teslimat geçmişi yok.
+PHONE_NO_MESSAGES,No messages.,Mesaj yok.
+PHONE_NO_NOTES,No notes.,Not yok.
+PHONE_NO_SIGNAL,No signal,Sinyal yok
+PHONE_SIGNAL_BACK,Signal restored.,Sinyal geri geldi.
+PHONE_NOTE_SAVED,NOTE SAVED,NOT KAYDEDİLDİ
+PHONE_CAMERA,Delivery photo,Teslimat fotoğrafı
+PHONE_PHOTO_1,Delivery photo  03:13,Teslimat fotoğrafı  03:13
+PHONE_PHOTO_2,Received from: Anonymous,Gönderen: Anonim
+PHONE_CALL,Calling,Aranıyor
+PHONE_CALL_NAME,Building security,Bina güvenliği
+NOTE_COURIER_TITLE,Another courier,Başka bir kurye
+NOTE_COURIER_TEXT,"Found a phone in 1304. Somebody delivered here before me. Messages, all from 03:13: ""Don't trust the elevator. There must be another way out.""","1304'te bir telefon buldum. Benden önce biri daha buraya teslimat yapmış. Hepsi 03:13'te yazılmış mesajlar: ""Asansöre güvenme. Başka bir çıkış olmalı."""
+NOTE_PLAN_TITLE,Service staircase,Servis merdiveni
+NOTE_PLAN_TEXT,"The floor plan shows a service staircase, separate from the elevator: the exit at the end of the main corridor, opposite the elevator.","Kat planında asansörden ayrı bir servis merdiveni var: ana koridorun sonunda, asansörün karşısındaki çıkış."
+NOTE_CODE_TITLE,Service exit code,Servis çıkışı kodu
+NOTE_CODE_TEXT,"From the recording: service staircase, access code 0714. ""Don't go back to the elevator.""","Kayıttan: servis merdiveni, giriş kodu 0714. ""Asansöre geri dönme."""
+P_ME_1,Finally. One last delivery and I can go home.,"Sonunda... Şunu da teslim edeyim, eve gideyim."
+P_ME_2,What the hell?,Ne oluyor be?
+P_CUSTOMER_1,I've been waiting for you.,Seni bekliyordum.
+P_CUSTOMER_2,Hurry up. It's getting cold.,Acele et. Soğuyor.
+LINE_BIKE,She'll start again. She always does.,Yine çalışır. Hep çalışır.
+LINE_ENTRANCE,Locked. The intercom is on the right.,Kilitli. Diafon sağ tarafta.
+LINE_NO_ANSWER,No answer. The order said 1301.,Cevap yok. Siparişte 1301 yazıyordu.
+LINE_TEA,Still warm. Whoever sits here can't be far.,Hâlâ sıcak. Burada oturan uzakta olamaz.
+LINE_CCTV_1,"That's me, coming in just now.","Bu benim, az önce girerken."
+LINE_CCTV_2,...There's nobody here.,...Burada kimse yok.
+LINE_LIFT_DEAD,It doesn't react.,Tepki vermiyor.
+LINE_DELIVER_FIRST,I still have a package to deliver.,Daha teslim edecek bir paketim var.
+LINE_TV_INSIDE,A television. Somebody is still up.,Televizyon sesi. Biri hâlâ uyanık.
+LINE_DINNER,Plates. Who eats at this hour?,Tabak sesleri. Bu saatte kim yemek yer?
+LINE_NOBODY,No one answers.,Kimse cevap vermiyor.
+LINE_SERVICE,A service exit. It's locked.,Servis çıkışı. Kilitli.
+C1_ME_1,1301. Should be down the hall.,1301. Koridorun ilerisinde olmalı.
+C1_ME_2,The door is open in the photo. But it's closed.,Fotoğrafta kapı aralık. Ama kapalı.
+C1_ME_3,Good night. Could you confirm the delivery?,İyi geceler. Teslimatı onaylar mısınız?
+C1_ME_4,Excuse me?,Efendim?
+C1_CUSTOMER_1,Thank you.,Teşekkür ederim.
+C1_CUSTOMER_2,We're not finished yet.,Daha işimiz bitmedi.
+C2_CUSTOMER_1,Where is my order?,Siparişim nerede?
+C2_CUSTOMER_2,I'm waiting for you.,Seni bekliyorum.
+C2_CUSTOMER_3,Wrong door.,Yanlış kapı.
+C2_ME_1,I left this at the door. Why am I holding it?,Bunu kapıya bırakmıştım. Neden hâlâ elimde?
+C2_ME_2,This is the same corridor... but it isn't.,Aynı koridor... ama değil.
+C2_ME_3,1305? It said 1301 a second ago.,1305 mi? Az önce 1301 yazıyordu.
+C2_ME_4,The power's gone. There has to be an electrical panel somewhere.,Elektrik gitti. Bir yerlerde elektrik panosu olmalı.
+C2_ME_5,There was someone behind me. On the screen.,Arkamda biri vardı. Ekranda.
+C2_ME_6,That was my voice.,Bu benim sesimdi.
+LINE_OLD_BAG,A courier's bag. It isn't mine.,Bir kurye çantası. Benim değil.
+LINE_LOST_BAG,Same company. Years old.,Aynı şirket. Yıllar öncesinden.
+LINE_WARDROBE,Empty. Those scratches are on the inside.,Boş. Bu tırnak izleri içeriden.
+LINE_SWITCH_ORDER,They all dropped. The order must matter.,Hepsi attı. Sıra önemli olmalı.
+LINE_SWITCH_HELP,"The notice says: main, lights, lift.","Uyarıda yazıyor: ana, ışık, asansör."
+LINE_MONITOR,That's this corridor. That's me.,"Bu, bu koridor. Bu da benim."
+C3_CUSTOMER_1,Why are you keeping me waiting?,Neden beni bekletiyorsun?
+C3_CUSTOMER_2,Don't look back.,Arkana bakma.
+C3_CUSTOMER_3,(photo),(fotoğraf)
+C3_ME_1,Who are you?,Sen kimsin?
+C3_ME_2,How do I get out of here?,Buradan nasıl çıkarım?
+C3_ME_3,A telephone. In 1302.,Bir telefon çalıyor. 1302'de.
+C3_ME_4,What... what was that?,O... o da neydi?
+C3_ME_5,That's me. In that apartment. Who took this?,Bu benim. O dairede. Bunu kim çekti?
+C3_ME_6,That sign wasn't there before.,Bu tabela daha önce burada yoktu.
+C3_CALL_1,Hello? Is someone there?,Alo? Orada biri var mı?
+C3_CALL_2,Yes! I'm trapped here. Can you call the police?,Evet! Burada mahsur kaldım. Polisi arar mısınız?
+C3_CALL_3,Did you come here for a delivery too?,Sen de mi teslimat için geldin?
+C3_CALL_4,"What do you mean, too?",Ne demek sen de?
+C3_CALL_5,"Listen carefully. Whatever it tells you, don't—","Beni iyi dinle. Sana ne söylerse söylesin, sakın—"
+C3_ENTITY_1,Your delivery has arrived.,Siparişiniz geldi.
+LINE_TV_OFF,It isn't plugged in.,Fişi takılı değil.
+LINE_CLOCKS,All these clocks. All of them 03:13.,Bunca saat. Hepsi 03:13.
+LINE_LATER,Locked. Humming behind it.,Kilitli. Arkasından bir uğultu geliyor.
+LINE_NO_POWER,"Electric lock, no power.",Elektrikli kilit. Akım yok.
+LINE_FAULT,"""Electrical fault - maintenance room."" The cables lead that way.","""Elektrik arızası - bakım odası."" Kablolar o tarafa gidiyor."
+C4_ME_1,Follow the cables.,Kabloları takip edeyim.
+C4_ME_2,That was the lock on the security room.,Güvenlik odasının kilidi açıldı.
+C4_ME_3,I'm still here. There has to be a way out.,Hâlâ buradayım. Bir çıkış olmalı.
+C4_ME_4,On the screen it's right outside. There's nothing there.,Ekranda tam kapının önünde. Ama orada hiçbir şey yok.
+C4_ME_5,There's another way out.,Başka bir çıkış var.
+C4_ENTITY_1,May I collect my delivery?,Siparişimi alabilir miyim?
+C4_ENTITY_2,Open the door. I found the exit.,Kapıyı aç. Çıkışı buldum.
+C4_ENTITY_3,Come on. Let's go home.,Hadi. Eve gidelim.
+C4_RADIO_1,Hello? Can anyone hear me?,Alo? Beni duyan var mı?
+C4_RADIO_2,Yes! Help me! I'm trapped in this building!,Evet! Yardım edin! Bu binada mahsur kaldım!
+C4_RADIO_3,Stay calm. Where exactly are you?,Sakin ol. Tam olarak neredesin?
+LINE_FUSE,A fuse is missing. There may be a spare on the bench.,Bir sigorta eksik. Tezgâhta yedeği olabilir.
+LINE_CAM_4,Camera four. That's the door behind me.,"Dört numaralı kamera. Bu, arkamdaki kapı."
+LINE_RADIO_DEAD,Only static.,Sadece parazit.
+LINE_OTHER_SIDE,I have to get inside first!,Önce içeri girmeliyim!
+LINE_NO_OPEN,No. That isn't me out there.,Hayır. Dışarıdaki ben değilim.
+C5_RADIO_1,We found you. Get in the elevator. We're waiting downstairs.,Seni bulduk. Asansöre bin. Aşağıda bekliyoruz.
+C5_ME_1,That's my voice. It was never security.,Bu benim sesim. Hiç güvenlik olmadı.
+C5_ME_2,A signal! The number from the security desk in the lobby.,Sinyal var! Lobideki güvenlik masasında yazan numara.
+C5_ME_3,Finally! I've been trapped inside your building!,Sonunda! Binanızda mahsur kaldım!
+C5_ME_4,1301. I'm on the thirteenth floor.,1301. On üçüncü kattayım.
+C5_ME_5,Yes! The thirteenth floor! The elevator keeps bringing me back here!,Evet! On üçüncü kat! Asansör beni sürekli buraya geri getiriyor!
+C5_ME_6,What?,Ne?
+C5_ME_7,Then where am I?,O zaman ben neredeyim?
+C5_ME_8,Couriers. They go in. Nobody comes out.,Kuryeler. İçeri giriyorlar. Çıkan yok.
+C5_SEC_1,Hello?,Alo?
+C5_SEC_2,Which apartment were you delivering to?,Hangi daireye teslimat yapıyordunuz?
+C5_SEC_3,Are you sure you have the correct address?,Adresin doğru olduğuna emin misiniz?
+C5_SEC_4,"Sir, listen carefully.","Beyefendi, beni iyi dinleyin."
+C5_SEC_5,This building doesn't have a thirteenth floor.,Bu binanın 13. katı yok.
+C5_SEC_6,After the twelfth floor comes the fourteenth. There is no apartment 1301.,On ikinci kattan sonra on dördüncü kat gelir. 1301 numaralı bir daire yok.
+C5_TAPE_1,I don't know how long I've been here.,Ne kadar zamandır burada olduğumu bilmiyorum.
+C5_TAPE_2,"The elevator doesn't take us anywhere. Every time we use it, everything starts again.",Asansör bizi hiçbir yere götürmüyor. Her bindiğimizde her şey yeniden başlıyor.
+C5_TAPE_3,I found the service staircase.,Servis merdivenini buldum.
+C5_TAPE_4,The access code is 0714.,Giriş kodu 0714.
+C5_TAPE_5,"If anyone finds this recording, don't go back to the elevator.","Bu kaydı bulan olursa, sakın asansöre geri dönmesin."
+C5_TAPE_6,...,...
+C5_CUSTOMER_1,Why did you call him?,Onu neden aradın?
+C5_CUSTOMER_2,He can't help you.,O sana yardım edemez.
+C5_CUSTOMER_3,You're staying here.,Burada kalıyorsun.
+C5_CUSTOMER_4,Just like the others.,Tıpkı diğerleri gibi.
+C5_PACKAGE,We've been waiting for you.,Seni bekliyorduk.
+C6_CUSTOMER_1,Your delivery is not complete.,Teslimatın tamamlanmadı.
+C6_ME_1,It's over. Finally.,Bitti. Sonunda.
+LINE_CODE,It needs a four-digit code.,Dört haneli bir kod istiyor.
+LINE_WRONG_CODE,Wrong.,Yanlış.
+PLAN_LIFT,ELEVATOR,ASANSÖR
+PLAN_STAIRS,SERVICE STAIRS,SERVİS MERDİVENİ
+CARD_TITLE,COURIER,KURYE
+DOC_PANEL,"AFTER A POWER FAILURE
+
+1.  MAIN
+2.  LIGHTS
+3.  LIFT
+
+In this order only. If a switch is thrown out of turn, all of them will trip.","ELEKTRİK KESİLİRSE
+
+1.  ANA
+2.  IŞIK
+3.  ASANSÖR
+
+Yalnızca bu sırayla. Sırası gelmeden kaldırılan şalter hepsini attırır."
+DOC_LOST_PHONE,"03:13   The elevator keeps bringing me back.
+
+03:13   There's someone in the hallway.
+
+03:13   I can hear its voice now.
+
+03:13   Don't trust the elevator. There must be another way out.
+
+(not sent)","03:13   Asansör beni sürekli geri getiriyor.
+
+03:13   Koridorda biri var.
+
+03:13   Artık sesini duyabiliyorum.
+
+03:13   Asansöre güvenme. Başka bir çıkış olmalı.
+
+(gönderilemedi)"
+DOC_PLAN,"Original floor plan. Somebody has circled a second way down, away from the elevator.","Orijinal kat planı. Biri, asansörden uzaktaki ikinci iniş yolunu daire içine almış."
+DOC_PACKAGE,"My own courier card. And a photo of me arriving, taken from the entrance.","Kendi kurye kartım. Ve binaya gelişimin, girişten çekilmiş bir fotoğrafı."
+NOTICE_2,"To all residents,
+
+The couriers have been asked to leave their parcels at the door.
+
+Please do not speak to them. Please do not let them in.
+
+Building management","Sayın sakinlerimiz,
+
+Kuryelerden paketleri kapıya bırakmaları istenmiştir.
+
+Lütfen onlarla konuşmayın. Lütfen içeri almayın.
+
+Bina yönetimi"
+
+P3_EXIT,[SHIFT] Run through the green light,[SHIFT] Yeşil ışıklı kapıdan koş
+P3_CREDITS,Credits,Emeği Geçenler
+P3_ART,Procedural art and sound · FLOOR 13,Prosedürel görsel ve ses tasarımı · FLOOR 13
+P3_BORDER,Borderless window,Çerçevesiz pencere
+P3_RES,Window size,Pencere boyutu
+P3_LIMIT,FPS limit,FPS sınırı
+P3_FOV,Field of view,Görüş açısı
+P3_DIFF,Difficulty,Zorluk
+P3_STORY,Normal,Normal
+P3_NORMAL,Hard,Zor
+P3_HARD,Nightmare,Kâbus
+P3_SOUND,Sound & motion,Ses ve hareket
+P3_VOICE,Dialogue,Diyalog
+P3_MUSIC,Music,Müzik
+P3_HORROR,Horror effects,Korku efektleri
+P3_NIGHT,Headphone mode,Kulaklık modu
+P3_MOTION,Camera shake,Kamera sarsıntısı
+P3_BOB,Head bob strength,Baş hareketi şiddeti
+P4_EXTRA,Horror & controls,Korku ve kontroller
+P4_INT,Horror intensity,Korku yoğunluğu
+P4_MILD,Restrained,Hafif
+P4_HEAVY,Intense,Yoğun
+P4_AIR,Breathing,Nefes
+P4_PULSE,Heartbeat,Kalp atışı
+P4_JUMP,Scare volume,Ani korku sesleri
+P4_STAMINA,Stamina,Dayanıklılık
+P4_PAD,Stick sensitivity,Kol hassasiyeti
+P4_DEAD,Look dead zone,Bakış ölü bölgesi
+P4_LAMP,Torch,El feneri
+P4_RESERVE,Emergency beam,Acil durum ışığı
+P4_LOW,Phone at 10% · emergency power available,Telefon %10 · acil durum gücü hazır
+P4_DIM,Low light · R to replace cells if available,Pil azalıyor · yedek varsa R ile değiştir
+P4_FULL,New batteries fitted,Piller değiştirildi
+P4_HIDE,[H] Take cover,[H] Saklan
+P4_LEAVE,[H] Leave cover,[H] Saklandığın yerden çık
+P4_CLEAR,The steps have faded.,Adımlar uzaklaştı.
+P4_WAIT,Something is listening.,Bir şey dinliyor.
+P4_HIDE_MSG,Are you comfortable in there?,Orada rahat mısın?
+P4_TORCH,[H] Take hand torch,[H] El fenerini al
+P4_CELL,[H] Take batteries,[H] Yedek pilleri al
+P4_BANK,[H] Use power bank,[H] Taşınabilir şarj cihazını kullan
+P4_GOT_TORCH,F · Hand torch equipped,F · El feneri hazır
+P4_GOT_CELL,R · Spare cells stored,R · Yedek piller alındı
+P4_GOT_BANK,Phone charged,Telefon şarj edildi
+P4_FOLD,[SHIFT] Run toward the green light · Keep going when the hall repeats,[SHIFT] Yeşil ışığa koş · Koridor tekrarlansa da durma
+P4_RESULT,%02d:%02d    ·    %s    ·    Captures %d    ·    Encounters %d    ·    Clues %d\nPhone %d%%    ·    Torch %s    ·    Endings %d/2    ·    Achievements %d/10,%02d:%02d    ·    %s    ·    Yakalanma %d    ·    Karşılaşma %d    ·    İpucu %d\nTelefon %d%%    ·    Fener %s    ·    Sonlar %d/2    ·    Başarımlar %d/10
+P4_LENS,[H] Look through the peephole,[H] Kapı deliğinden bak
+P4_BACK,[H] Step back,[H] Geri çekil
+P4_BADGES,Achievements,Başarımlar
+BADGE_CH1,Last Delivery,Son Teslimat
+BADGE_CH2,Wrong Floor,Yanlış Kat
+BADGE_COURIER,Missing Courier,Kayıp Kurye
+BADGE_CH4,Don't Look Back,Arkana Bakma
+BADGE_CH4_AFTER,Close Call,Kıl Payı
+BADGE_CH5_COLLAPSE,The Truth,Gerçek
+BADGE_FALSE_ESCAPE,False Escape,Sahte Kaçış
+BADGE_TRUE_ESCAPE,True Escape,Gerçek Kaçış
+BADGE_BOTH,Both Sides,İki Taraf
+BADGE_CLEAN,No One Caught Me,Beni Kimse Yakalayamadı
+V5_ORDER,New delivery · Check destination,Yeni teslimat · Adresi kontrol et
+V5_TEXT,Kill the engine outside. The baby wakes easily.,Kapının önünde motoru kapat. Bebek hemen uyanıyor.
+V5_SETTINGS,Guidance & sound,Yönlendirme ve ses
+V5_GUIDE,Guidance,Yönlendirme
+V5_OFF,Off,Kapalı
+V5_TASK,Objective only,Sadece görev
+V5_HELP,Progressive hints,Kademeli ipuçları
+V5_ALPHA,Opacity,Opaklık
+V5_SCALE,Objective size,Görev boyutu
+V5_SUB,Subtitle size,Altyazı boyutu
+V5_LANG,Recordings,Kayıt dili
+V5_AUTO,Automatic,Otomatik
+V5_ENTITY,Creature,Varlık
+V5_SELF,Steps & engine,Adımlar ve motor
+V5_UI,Interface,Arayüz
+V5_DONE,Previous task complete,Önceki görev tamamlandı
+V5_NOW,CURRENT OBJECTIVE,MEVCUT GÖREV
+V5_LOST,Recalculating…   0 m,Rota yenileniyor…   0 m
+V5_HISTORY,618 · Assigned by recipient. Shift accepted 03:13 tomorrow. Two prior pickups.,618 · Alıcı seni seçti. Vardiya onayı yarın 03.13. Önceki iki alım kayıtlı.
+V5_ME,Two pickups? Great. Someone forgot to scan it again.,İki kere mi alınmış? Yine biri barkodu okutmayı unutmuş.
+V5_RESIDENT,"Did you find his keys? Blue string, tied round the ring.",Anahtarını buldun mu? Halkasına mavi ip bağlamıştı.
+V5_NEIGHBOUR,Behind the door,Kapının arkasından
+V5_TAPE,I tied blue string to my keys. Mum can hear them before I get to the door.,Anahtarlarıma mavi ip bağladım. Annem daha kapıya gelmeden sesimi tanır.
+V5_SEC,Stay on the line. What colour is your bike? I'll meet you downstairs.,Hatta kalın. Motorunuz ne renk? Aşağıda karşılayayım sizi.
+V5_ME2,Red. By the lamp. Can you see it?,Kırmızı. Direğin dibinde. Görüyor musunuz?
+V5_SEC2,I see it. Wait. You're still sitting on it. Who am I talking to?,Görüyorum. Bir saniye… Siz hâlâ motorun üstündesiniz. Ben kiminle konuşuyorum?
+V5_HOME,That's my spare key. I left it at home.,Bu benim yedek anahtarım. Evde bırakmıştım.
+V5_FREE,Mum? It's me. Can you stay on the line until I get home?,Anne? Benim. Eve varana kadar hatta kalır mısın?
+G_dispatch,Review the address,Adresi kontrol et
+H_dispatch,Read the delivery screen.,Teslimat ekranını oku.
+T_dispatch,Confirm with E / A.,E / A ile onayla.
+G_start,Start the engine,Motoru çalıştır
+H_start,Use the ignition.,Kontağı aç.
+T_start,Press E / A.,E / A tuşuna bas.
+G_drive,Follow the road · W / S · A / D,Yolu izle · W / S · A / D
+H_drive,Accelerate with W or left stick up.,W veya sol çubuk yukarı ile hızlan.
+T_drive,Hold crouch to centre. S brakes.,Eğil tuşuyla ortala. S ile fren yap.
+G_park,Park by the lamp,Lambanın altına park et
+H_park,Switch off the engine.,Motoru kapat.
+T_park,Press E / A.,E / A tuşuna bas.
+G_off,Get off the bike,Motordan in
+H_off,Use the pavement side.,Kaldırım tarafına in.
+T_off,Press E / A.,E / A tuşuna bas.
+G_step,Stepping down…,Motordan iniyorsun…
+G_parcel,Collect the package,Paketi al
+H_parcel,Check the rear box.,Arka kutuya bak.
+T_parcel,Press E / A.,E / A tuşuna bas.
+G_prologue,Buzz the apartment,Daireyi ara
+H_prologue,Find the panel beside the entrance.,Girişin yanındaki paneli bul.
+T_prologue,Use the apartment number on your phone.,Telefondaki daire numarasını gir.
+G_lobby,Enter the building,Apartmana gir
+H_lobby,The buzzer released the door.,Kapı otomatiği açıldı.
+T_lobby,Walk through the glass entrance.,Cam kapıdan içeri gir.
+G_lift,Take the lift,Asansöre bin
+H_lift,Go to the lift doors.,Asansör kapısına git.
+T_lift,Call it if shut and step all the way inside.,Kapalıysa çağır ve kabine tamamen gir.
+G_ch1,Deliver to 1301,Paketi 1301’e götür
+H_ch1,Read the door numbers.,Kapı numaralarına bak.
+T_ch1,Check the far end on the left.,Koridorun ilerisinde soldaki kapılara bak.
+G_photo,Photograph the delivery,Teslimat fotoğrafını çek
+H_photo,Frame the parcel.,Paketi kadraja al.
+T_photo,Step back from the door with the phone up.,Telefon açıkken kapıdan bir adım uzaklaş.
+G_return,Go back down,Aşağı in
+H_return,Return to the lift.,Asansöre dön.
+T_return,Use the panel inside.,Kabin içindeki paneli kullan.
+G_ch2,Check the delivery door again,Teslimat kapısını tekrar kontrol et
+H_ch2,Retrace your steps.,Geldiğin yolu izle.
+T_ch2,Approach the original doorstep.,Paketi bıraktığın eşiğe yaklaş.
+G_search,Look for a way down,Aşağı inmenin yolunu ara
+H_search,Check the corridor.,Koridoru kontrol et.
+T_search,Try calling the lift again.,Asansörü tekrar çağırmayı dene.
+G_power,Restore power,Elektriği geri getir
+H_power,Search the side corridor.,Yan koridoru ara.
+T_power,Read the instructions near the switches.,Şalterlerin yanındaki talimatı oku.
+G_monitor,Check the wall monitor,Duvar ekranını kontrol et
+H_monitor,Stay by the switches.,Şalterlerin yanında kal.
+T_monitor,Watch the live image.,Canlı görüntüyü izle.
+G_ch3,Leave the lift,Asansörden çık
+H_ch3,Walk into the corridor.,Koridora ilerle.
+T_ch3,Move away from the lift doors.,Asansör kapısından uzaklaş.
+G_telephone,Answer the ringing phone,Çalan telefonu aç
+H_telephone,Follow the ringing.,Zil sesini takip et.
+T_telephone,Check inside 1302.,1302’nin içine bak.
+G_listen,Watch and listen,İzle ve dinle
+H_listen,Stay alert.,Tetikte kal.
+T_listen,Watch the screen and the door.,Ekranı ve kapıyı izle.
+G_open,Check the door,Kapıyı kontrol et
+H_open,Approach the knocking.,Vurulan kapıya yaklaş.
+T_open,Use the door from inside.,İçeriden kapıyı aç.
+G_ch3_security,Find security,Güvenliği bul
+H_ch3_security,Try the side passage.,Yan geçide bak.
+T_ch3_security,Check the door and its status panel.,Kapıyı ve durum panelini incele.
+G_ch4,Restore power to security,Güvenliğe elektrik ver
+H_ch4,Find maintenance.,Bakım odasını bul.
+T_ch4,Follow the passage past security.,Güvenlik odasını geçip koridorda ilerle.
+G_fuse,Find a fuse,Sigorta bul
+H_fuse,Search maintenance.,Bakım odasını ara.
+T_fuse,Look around the work surface.,Tezgâhı kontrol et.
+G_install,Fit the fuse,Sigortayı tak
+H_install,Find the fuse box.,Sigorta kutusunu bul.
+T_install,Use the open panel.,Açık panoyla etkileşime gir.
+G_lever,Throw the lever,Şalteri indir
+H_lever,Return to the panel.,Panoya dön.
+T_lever,Use the fuse box again.,Sigorta kutusunu tekrar kullan.
+G_ch4_room,Enter security,Güvenlik odasına gir
+H_ch4_room,Go back into the passage.,Geçide geri çık.
+T_ch4_room,Check the powered door.,Elektriği gelen kapıya bak.
+G_screens,Inspect the feeds,Kamera kayıtlarını incele
+H_screens,Enter the room.,Odaya gir.
+T_screens,Approach the monitor bank.,Ekranlara yaklaş.
+G_ch4_chase,Green light · Run and bar the door,Yeşil ışık · Koş ve kapıyı sürgüle
+H_ch4_chase,Duck under obstacles.,Engellerin altından eğilerek geç.
+T_ch4_chase,Bar the door from inside.,İçeriden sürgüyü çek.
+G_ch4_after,Wait for the steps to fade,Adımların uzaklaşmasını bekle
+H_ch4_after,Stay in maintenance.,Bakım odasında kal.
+T_ch4_after,Listen at the front door.,Ön kapıyı dinle.
+G_radio,Answer the radio,Telsize cevap ver
+H_radio,Leave through the front door.,Ön kapıdan çık.
+T_radio,Return to the security desk.,Güvenlik masasına dön.
+G_ch5,Find a signal,Sinyal bul
+H_ch5,Move into the main hall.,Ana koridora ilerle.
+T_ch5,Wait outside the service rooms.,Servis odalarının dışında bekle.
+G_call,Call security,Güvenliği ara
+H_call,Stay in the hall.,Koridorda kal.
+T_call,Confirm the call on the phone.,Telefondaki aramayı onayla.
+G_ch5_collapse,Run to the green light,Yeşil ışığa koş
+H_ch5_collapse,Keep moving.,Durma.
+T_ch5_collapse,Cross the lit threshold.,Aydınlık eşiği geç.
+G_package,Open the parcel,Paketi aç
+H_package,Check the label.,Etikete bak.
+T_package,Use the interaction button.,Etkileşim tuşuna bas.
+G_ch6,Find an exit,Bir çıkış bul
+H_ch6,Keep moving.,Hareket et.
+T_ch6,Look for a lit way out.,Aydınlık bir çıkış ara.
+G_bike,Return to the motorcycle,Motosiklete dön
+H_bike,Leave the lobby.,Lobiden çık.
+T_bike,Walk to the red bike by the lamp.,Lambanın yanındaki kırmızı motora git.
+G_ch6_stairs,Descend · Follow exit signs,Aşağı in · Çıkış tabelalarını izle
+H_ch6_stairs,Turn at the landings.,Sahanlıklardan dön.
+T_ch6_stairs,Open the final door and run outside.,Son kapıyı aç ve dışarı koş.
+V5_FEEDS,Optional · Review the lobby feeds,İsteğe bağlı · Lobi kameralarına bak
+V6_GUIDE,Caretaker,Kapıcı
+V6_ORDER,Last job. That covers the petrol.,Son iş. Benzin parasını da çıkardık.
+V6_RIDE,Zero metres? I'm still on the avenue.,Sıfır metre mi? Daha caddedeyim.
+V6_ASK,Ask for help,Yardım iste
+V6_ANSWER,Answer the call,Aramayı yanıtla
+V6_G1,"Hey. Are you stuck too? Come here, away from the camera.","Hey. Sen de mi kaldın? Gel, kameranın önünden çekil."
+V6_Q1,Can you get me downstairs? I've tried the lift twice.,Beni aşağı indirebilir misiniz? Asansörü iki kere denedim.
+V6_G2,I look after the building. We can cut through my flat to the fire escape.,Binaya ben bakıyorum. Benim daireden yangın merdivenine çıkarız.
+V6_G3,Mind the wet paint. I finished that door this morning.,Boyaya dikkat. O kapıyı sabah bitirdim.
+V6_Q2,There's dust on the handle. How long have you been here?,Kapı kolu toz içinde. Siz ne zamandır buradasınız?
+V6_G4,First night. They only gave me the keys an hour ago.,İlk gecem. Anahtarları vereli bir saat oldu.
+V6_G5,Leave the bag inside. I'll hold the stairs open for you.,Çantayı içeri bırak. Ben merdiven kapısını açık tutarım.
+V6_Q3,Same order number. Three different signatures. That's my handwriting.,Aynı sipariş numarası. Üç ayrı imza. Bu benim yazım.
+V6_T1,"Deniz, it's me. I found the room you told me about. There's no second door.","Deniz, benim. Dediğin odayı buldum. İkinci bir kapı yok."
+V6_T2,"I tore the lining of the red bag. If you see another one with that tear, leave it.",Kırmızı çantanın astarını yırttım. Aynı yırtığı başka çantada görürsen sakın alma.
+V6_T3,He keeps calling himself the caretaker. Yesterday he came in wearing my jacket.,Kendine kapıcı deyip duruyor. Dün içeri benim montumla girdi.
+V6_Q4,He wanted me in here. He knew I'd follow.,Beni buraya sokmak istedi. Peşinden geleceğimi biliyordu.
+V6_S1,Security. Stay where you are. I can see you on camera four.,Güvenlik. Olduğunuz yerde kalın. Dördüncü kamerada sizi görüyorum.
+V6_Q5,Which camera? I'm in a bedroom.,Hangi kamera? Yatak odasındayım.
+V6_S2,"No, you're in the lift. Put your hand against the glass.","Hayır, asansördesiniz. Elinizi cama koyun."
+V6_S3,Keep your hand there. The glass is warm on this side.,Elinizi çekmeyin. Camın bu tarafı sıcak.
+V6_S4,Who's there with you? I haven't said anything yet.,Yanınızda kim var? Ben daha bir şey söylemedim.
+V6_Q6,There's no glass in this lift.,Bu asansörde cam yok ki.
+V6_Q7,I felt the rain on my face. How am I back here?,Yağmuru yüzümde hissettim. Nasıl yine buradayım?
+V6_H1,It heard the radio. I need somewhere to hide.,Telsizi duydu. Saklanacak bir yer bulmalıyım.
+V6_H2,It stopped when I stopped. It's listening for my feet.,Ben durunca o da durdu. Adımlarımı dinliyor.
+V6_PAPER,"RETURN BOOK   /   03:13
+
+Ticket 618 · Ece · red bag · collected Monday.
+Ticket 618 · Arda · red bag · collected Friday.
+Ticket 618 · Your signature · delivery tomorrow.
+
+On the back, written in pencil
+“Every time he tells a different story about this room. Count the doors before you follow him. I pinned the prints above the blue thread.”","İADE DEFTERİ   /   03.13
+
+Fiş 618 · Ece · kırmızı çanta · Pazartesi alındı.
+Fiş 618 · Arda · kırmızı çanta · Cuma alındı.
+Fiş 618 · Senin imzan · teslimat yarın.
+
+Arkada kurşun kalemle bir not var.
+“Her defasında bu oda hakkında farklı bir hikâye anlatıyor. Peşinden gitmeden önce kapıları say. Fotoğrafları mavi ipin üstüne tutturdum.”"
+V6_PRINT,"MONDAY   /   03:13
+
+The jacket and helmet are yours. You bought the helmet yesterday. Someone has circled the open doorway with a fingernail.
+
+“Play the last file on the broken handset by the mattress. Don't stand in the doorway while you listen.”","PAZARTESİ   /   03.13
+
+Mont da kask da senin. Kaskı dün aldın. Birisi açık kapının çevresini tırnağıyla çizmiş.
+
+“Yatağın yanındaki kırık telefonda son dosyayı aç. Dinlerken kapının önünde durma.”"
+G_rescue,Talk to the stranger,Yabancıyla konuş
+H_rescue,Follow the knock.,Tıkırtıya yönel.
+T_rescue,Go to the corner outside security.,Güvenliğin dışındaki köşeye git.
+G_follow,Follow the caretaker,Kapıcıyı takip et
+H_follow,Stay near him.,Yakınında kal.
+T_follow,Follow the main corridor towards the lift.,Ana koridordan asansöre doğru ilerle.
+G_archive,Read the return slips,İade fişlerini oku
+H_archive,Check the open bedroom.,Açık yatak odasını ara.
+T_archive,Look beside the fallen table in 1304.,1304’te devrilen masanın yanına bak.
+G_prints,Examine the photographs,Fotoğrafları incele
+H_prints,Look for blue tape.,Mavi bandı ara.
+T_prints,Approach the wardrobe at the back.,Arkadaki dolaba yaklaş.
+G_tape,Play the damaged phone,Kırık telefondaki kaydı aç
+H_tape,Check by the mattress.,Yatağın yanına bak.
+T_tape,Use the lit handset on the edge.,Kenardaki ışıklı telefonu kullan.
+G_threshold,Watch the doorway,Kapı eşiğine bak
+H_threshold,Listen to the hall.,Koridoru dinle.
+T_threshold,Face the open door.,Açık kapıya dön.
+G_misdial,Answer security,Güvenliğin aramasını yanıtla
+H_misdial,Your phone is ringing.,Telefonun çalıyor.
+T_misdial,Press E or pad A.,E veya kumandada A.
+G_locate,Find the second voice,İkinci sesin kaynağını bul
+H_locate,Listen near the lift.,Asansör yakınını dinle.
+T_locate,Leave 1304 and approach the lift doors.,1304’ten çıkıp asansöre yaklaş.
+G_returncar,Take the lit lift,Işığı yanan asansöre bin
+H_returncar,Step inside.,Kabine gir.
+T_returncar,Stand clear of the threshold.,Eşikten uzaklaş.
+G_street,Reach the pavement,Kaldırıma çık
+H_street,Walk past the desk.,Masayı geç.
+T_street,Go through the lobby doors.,Lobi kapılarından dışarı çık.
+G_backdesk,Return to the security door,Güvenlik kapısına dön
+H_backdesk,Follow the corridor to the far end.,Koridorun sonuna git.
+T_backdesk,Take the side passage to the status panel.,Yan koridordan durum paneline git.
+G_hunt,Hide in maintenance,Bakım odasına saklan
+H_hunt,Look for the green light near the pipes.,Boruların yanındaki yeşil ışığı bul.
+T_hunt,Leave security and enter maintenance. Press H by the pipes.,Güvenlikten bakım odasına geç. Boruların yanında H kullan.
+G_pipes,Light off · H / D-pad down to hide,Işığı kapat · H / yön aşağı ile saklan
+H_pipes,Stay by the green light.,Yeşil ışığın yanında kal.
+T_pipes,Turn off the torch and hide against the pipes.,Feneri kapatıp boruların dibine saklan.
+G_hold,Keep still until it backs away,Geri çekilene kadar kıpırdama
+H_hold,Keep the light off.,Işığı kapalı tut.
+T_hold,Wait for the dragging steps.,Sürüklenen adımları bekle.
+G_slip,Sneak back to security,Sessizce güvenliğe dön
+H_slip,Leave cover and crouch.,Saklandığın yerden çıkıp eğil.
+T_slip,Move quietly to the monitor desk and stop.,Ekranların olduğu masaya sessizce git ve dur.
+G_quiet,Stop · It heard you,Dur · Seni duydu
+H_quiet,Turn off the light.,Işığı kapat.
+T_quiet,"Stay still, then crouch back to security.","Kıpırdama, sonra eğilerek güvenliğe dön."
+S7_LAST_1,618   /   Next pickup · your address,618   /   Sıradaki alım · ev adresin
+S7_LAST_2,618   /   No courier assigned,618   /   Atanmış kurye yok
+S7_HIDE,Hide in the wardrobe · H / D-pad down,Dolaba gir ve saklan · H / Yön aşağı
+S7_WAIT,Stay quiet until the footsteps fade,Adımlar uzaklaşana kadar sessiz kal
+S7_DARK,Turn the flashlight off · F,Feneri kapat · F
+S7_LEAVE,Leave cover · H / D-pad down,Siperden çık · H / Yön aşağı
+H_S7_LEAVE,Crouch to keep your steps quiet.,Sessiz yürümek için eğil.
+T_S7_LEAVE,Press H again to leave cover.,Çıkmak için tekrar H tuşuna bas.
+H_S7_HIDE,Stand close to the wardrobe.,Dolabın dibinde dur.
+T_S7_HIDE,Press H to conceal yourself.,Saklanmak için H tuşuna bas.
+H_S7_WAIT,Keep the light off.,Feneri kapalı tut.
+T_S7_WAIT,Stay still and listen for the steps moving away.,Kıpırdama ve ayak seslerinin uzaklaşmasını bekle.
+S7_SCAN,618 · Second barcode scanned. Duplicate rejected. Both parcels are signed out to you.,618 · İkinci barkod okundu. Kopya reddedildi. İki paket de senin üzerine kayıtlı.
+S7_SHIFT,Staff login · Your courier ID was used to clock in here yesterday at 03:13.,Personel girişi · Dün 03.13’te burada senin kurye numaranla mesai başlatıldı.
+S7_DECOY,Stay in that room. Ignore the sound coming from the lift.,Odadan çıkma. Asansörden gelen sesi duymazdan gel.
+S7_VOID,618 · Exit rejected. Return address matches the pickup address.,618 · Çıkış reddedildi. İade adresiyle alım adresi aynı.
+S7_LIGHT,Keep your light on. We need to see you.,Fenerin açık kalsın. Seni görmemiz lazım.
+S8_CAM,CAM 06 · 03:13,KAM 06 · 03:13
+S8_ECHO,Two knocks. The chair moved. I haven't been in that room.,İki tık sesi. Sandalye oynadı. O odaya hiç girmedim.
+S8_LOAD,Retrieving delivery record…,Teslimat kaydı açılıyor…
+S8_TRUE,CAM 06   /   03:14   /   NO SIGNAL,KAM 06   /   03:14   /   SİNYAL YOK
+S8_FALSE,CAM 06   /   03:13   /   REPLAY,KAM 06   /   03:13   /   TEKRAR
+P9_DROP,Drop / recall parcel,Paketi bırak / geri al
+P9_PICK,Pick up parcel,Paketi al
+P9_LEFT,Hold the drop key to recover a lost parcel.,Kayıp paketi geri almak için bırakma tuşunu basılı tut.
+P9_RETURN,The parcel is back in your hands.,Paket yine elinde.
+P9_SPACE,Find clear ground and put the phone away.,Telefonu indir ve boş bir yer bul.
+P9_SELF,My number,Kendi numaram
+P9_UNKNOWN,Private caller,Gizli numara
+P9_MSG0,I heard you put it down.,Bıraktığını duydum.
+P9_MSG1,Why are you breathing on both ends?,Hattın iki ucunda da neden senin nefesin var?
+P9_MSG2,That was your voice on the other side.,Öbür taraftaki ses senindi.
+P9_MSG3,No one hung up. The line is still open.,Kimse kapatmadı. Hat hâlâ açık.
+P9_RING,Ringer on,Zil açık
+P9_MUTE,Silent mode,Sessiz mod
+P9_INCOMING,Incoming · Q phone · M mute,Arama · Q telefon · M sessiz
+P9_HOLD,Hold B to steady your breath,Nefesini tutmak için B basılı
+P9_GASP,Let go and breathe,Tuşu bırak ve nefes al
+P9_PEEK,V · close / peek / open,V · kapat / arala / aç
+P9_NORMAL,Normal,Normal
+P9_CLUE,The blueprints skip a floor. Read the numbers on either side in order.,Planda bir kat atlanmış. İki yanındaki sayıları sırayla oku.
+P9_TRAIL,Check the times on the drawings and the repair records.,Çizimlerdeki ve bakım kayıtlarındaki saatleri karşılaştır.
+P9_LOST,Connection lost,Bağlantı kesildi
+P9_BADGE,Last signal · 03:13,Son sinyal · 03:13
+P9_ECHO,The number on the plan matches a channel. Watch the playback counter.,Plandaki numara bir kanalla eşleşiyor. Kayıt sayacını izle.
+P9_TAG,Service intercom 07 · Tape index 14. The service lock reads channel then index.,Servis hattı 07 · Bant sırası 14. Servis kilidi önce hattı sonra sırayı okur.
+P9_REEL,One channel is missing from the wall. Find the recording left off the grid.,Ekranlarda bir kanal eksik. Sisteme alınmayan kaydı bul.
+P9_FEED,Service route · Match the camera number with the tape index in the log.,Servis yolu · Kamera numarasıyla kayıttaki bant sırasını eşleştir.
+P9_STATIC,Signal interrupted,Sinyal kesildi
+P9_ORDER,Trace the circuit from the supply to the lamps. The lift draws power last.,Devreyi kaynaktan lambalara kadar takip et. Asansör en son güç çeker.
+P9_RUN,Follow the dry edges. Broken glass carries sound.,Kuru kenarları takip et. Kırık cam ses çıkarır.
+P9_VOICE,Did you hear that twice?,Sen de iki kere duydun mu?
